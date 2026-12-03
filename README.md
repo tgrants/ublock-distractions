@@ -28,13 +28,16 @@ The goal of this project is to remove the manifestations of such practices.
 
 ## Contributing
 
-Contributions are welcome. Please use
+Contributions are welcome. Please see the
+[Contributing guidelines](CONTRIBUTING.md) to get started and use
 [Discussions](https://github.com/tgrants/ublock-distractions/discussions)
 to talk about proposals before creating issues or pull requests.
 
 Web platforms get updated frequently, so a maintainer is required for the lists
 that I don't use myself. If you're interested in becoming one, you are more than
-welcome to. Filter lists with unpatched issues will be deprecated after a while.
+welcome to - reach out trough discussions or contact me directly. The
+maintainers are listed in [MAINTAINERS.md](MAINTAINERS.md).
+Filter lists with unpatched issues will be deprecated after a while.
 
 ## License
 
