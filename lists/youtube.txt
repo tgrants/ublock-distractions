@@ -4,3 +4,7 @@ www.youtube.com##ytd-mini-guide-entry-renderer:nth-of-type(-n+2)
 
 ! Homepage feed
 www.youtube.com##body:matches-path(/^\/$/) #page-manager
+www.youtube.com##ytd-browse[page-subtype="home"]
+
+! Suggested videos sidebar
+youtube.com###secondary
