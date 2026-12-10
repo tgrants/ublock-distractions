@@ -2,8 +2,8 @@
 www.youtube.com##body:matches-path(/^\/$/) #page-manager
 www.youtube.com##ytd-browse[page-subtype="home"]
 
-! Suggested videos sidebar
-www.youtube.com###secondary
+! Suggested videos in sidebar
+www.youtube.com##ytd-watch-next-secondary-results-renderer
 
 ! Home and shorts buttons in sidebar
 www.youtube.com##ytd-guide-entry-renderer:has(a[href="/"])
@@ -18,3 +18,8 @@ www.youtube.com##ytd-guide-section-renderer:has(a[href="/gaming"])
 
 ! Shelves in search
 www.youtube.com##ytd-search .ytGridShelfViewModelHost
+
+! End suggestions and cards
+www.youtube.com##.ytp-endscreen-content
+www.youtube.com##.ytp-fullscreen-grid
+www.youtube.com##.ytp-ce-element
