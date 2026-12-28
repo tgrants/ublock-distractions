@@ -1,12 +1,14 @@
 # ublock-distractions
 
+![Discord](https://img.shields.io/discord/1586764465410678807?logo=discord&logoColor=white&label=Discord&link=https%3A%2F%2Fdiscord.gg%2FKjHW7TnUd5)
+
 Opinionated filter lists to block algorithmic feeds, distractions and other
-unwanted elements using uBlock Origin.
+unwanted elements using [uBlock Origin](https://github.com/gorhill/uBlock).
 
 ## Motivation
 
 Many web platforms have increasingly been optimized to maximize user engagement,
-often trough questionalble or even outright harmful practices.
+often trough questionable or even outright harmful practices.
 
 The goal of this project is to remove the manifestations of such practices.
 
@@ -38,6 +40,12 @@ that I don't use myself. If you're interested in becoming one, you are more than
 welcome to - reach out trough discussions or contact me directly. The
 maintainers are listed in [MAINTAINERS.md](MAINTAINERS.md).
 Filter lists with unpatched issues will be deprecated after a while.
+
+### Community
+
+If you want to contribute or participate without having a Github account or
+related skills, you can report issues and make suggestions in our
+[Discord](https://discord.gg/KjHW7TnUd5) server.
 
 ## License
 
