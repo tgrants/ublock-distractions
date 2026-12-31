@@ -1,6 +1,16 @@
-! Feed on /, r/popular, r/explore and r/all
-reddit.com#?#:matches-path(/^\/(r\/popular\/|r\/all\/|explore\/)?$/) main#main-content
-reddit.com#?#:matches-path(/^\/(r\/popular\/|r\/all\/|explore\/)?$/) #subgrid-container
+! Feed on /, r/popular, and /explore/
+reddit.com#?#:matches-path(/^\/(r\/popular\/|explore\/)?$/) main#main-content
+reddit.com#?#:matches-path(/^\/(r\/popular\/|explore\/)?$/) #subgrid-container
+
+! Navbar
+!! Home, Popular, News, Explore
+reddit.com##left-nav-top-section
+reddit.com##left-nav-top-section + hr
+!! Games on Reddit
+reddit.com##faceplate-tracker[noun="games_drawer"]
+reddit.com##faceplate-tracker[noun="games_drawer"] + hr
+!! Recent
+reddit.com###recent-communities-section
 
 ! Recent posts
 reddit.com##recent-posts
