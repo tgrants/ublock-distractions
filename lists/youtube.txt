@@ -2,19 +2,24 @@
 www.youtube.com##body:matches-path(/^\/$/) #page-manager
 www.youtube.com##ytd-browse[page-subtype="home"]
 
-! Suggested videos in sidebar
+! Suggested videos in right sidebar
 www.youtube.com##ytd-watch-next-secondary-results-renderer
 
-! Home and shorts buttons in sidebar
-www.youtube.com##ytd-guide-entry-renderer:has(a[href="/"])
+! Left sidebar
+!! Shorts
 www.youtube.com##ytd-guide-entry-renderer:has(a[title="Shorts"])
-
-! Home and shorts buttons in mini sidebar
-www.youtube.com##ytd-mini-guide-entry-renderer:has(a[href="/"])
 www.youtube.com##ytd-mini-guide-entry-renderer:has(a[title="Shorts"])
-
-! Exlpore section in sidebar
-www.youtube.com##ytd-guide-section-renderer:has(a[href="/gaming"])
+!! Playables
+www.youtube.com##ytd-guide-entry-renderer:has(a[href^="/playables"])
+www.youtube.com##ytd-mini-guide-entry-renderer:has(a[href^="/playables"])
+!! Movies
+www.youtube.com##ytd-guide-entry-renderer:has(a[href^="/feed/storefront"])
+!! Music
+www.youtube.com##ytd-guide-entry-renderer:has(a[href="/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ"])
+!! Music charts
+www.youtube.com##ytd-guide-entry-renderer:has(a[href^="/feed/charts"])
+!! Gaming
+www.youtube.com##ytd-guide-entry-renderer:has(a[href^="/gaming"])
 
 ! Shelves in search
 www.youtube.com##ytd-search .ytGridShelfViewModelHost
